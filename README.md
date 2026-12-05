@@ -1,13 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:36bcf7&height=180&section=header&text=Hi,%20I'm%20Shamita%20%F0%9F%91%8B&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Robotics%20%26%20Automation%20Engineer&descAlignY=58&descSize=18" alt="Hi, I'm Shamita"/>
+<img width="100%" src="banner-green.svg" alt="Hi, I'm Shamita - Robotics & Automation Engineer"/>
 
 <p align="center">
-  M.Sc. student at TU Dortmund · Dortmund, Germany
-</p>
-
-<p align="center">
-  <a href="https://svish1.github.io"><img src="https://img.shields.io/badge/Portfolio-36bcf7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/shamita-nalamutt/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:shamitanalamutt01@gmail.com"><img src="https://img.shields.io/badge/Email-7ee0c3?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
+  <a href="https://svish1.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=39d353&labelColor=000000" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/shamita-nalamutt/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39d353&labelColor=000000" alt="LinkedIn"/></a>
+  <a href="mailto:shamitanalamutt01@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=39d353&labelColor=000000" alt="Email"/></a>
 </p>
 
 ---
@@ -92,33 +88,31 @@ Commands like *"build a tower on the left pad: blue, then green, then red"* beco
 ## Tools I use
 
 **Robotics**<br>
-<img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white"/>
-<img src="https://img.shields.io/badge/MoveIt_2-1f6feb?style=flat-square"/>
-<img src="https://img.shields.io/badge/Nav2-2ea043?style=flat-square"/>
-<img src="https://img.shields.io/badge/Gazebo-f58113?style=flat-square"/>
-<img src="https://img.shields.io/badge/MuJoCo-8250df?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/ROS_2-000000?style=flat-square&logo=ros&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/MoveIt_2-000000?style=flat-square&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/Nav2-000000?style=flat-square&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/Gazebo-000000?style=flat-square&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/MuJoCo-000000?style=flat-square&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/OpenCV-000000?style=flat-square&logo=opencv&logoColor=39d353&labelColor=000000"/>
 
 **Programming**<br>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/RTOS-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/Bash-000000?style=flat-square&logo=gnubash&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/RTOS-000000?style=flat-square&logoColor=39d353&labelColor=000000"/>
 
 **ML**<br>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/pandas-000000?style=flat-square&logo=pandas&logoColor=39d353&labelColor=000000"/>
 
 **Automation**<br>
-<img src="https://img.shields.io/badge/Siemens_TIA_Portal-009999?style=flat-square&logo=siemens&logoColor=white"/>
-<img src="https://img.shields.io/badge/PLC-0b7285?style=flat-square"/>
-<img src="https://img.shields.io/badge/SolidWorks-d1001f?style=flat-square"/>
+<img src="https://img.shields.io/badge/Siemens_TIA_Portal-000000?style=flat-square&logo=siemens&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/PLC-000000?style=flat-square&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/SolidWorks-000000?style=flat-square&logoColor=39d353&labelColor=000000"/>
 
 **Tools**<br>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:36bcf7,100:0d1117&height=100&section=footer"/>
+<img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=39d353&labelColor=000000"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=39d353&labelColor=000000"/>
